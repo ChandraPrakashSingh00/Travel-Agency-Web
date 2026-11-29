@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voyara — Handcrafted Holidays &amp; Tour Packages</title>
+  <meta name="description" content="Voyara plans handcrafted holidays, tour packages, hotels and flights across 120+ destinations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<!-- ================= NAVBAR ================= -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="logo" aria-label="Voyara home">
+      <span class="logo-mark">
+        <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+      </span>
+      Voyara
+    </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle sr-only">
+    <label for="nav-toggle" class="hamburger" aria-label="Toggle menu"><span></span></label>
+
+    <nav class="nav-menu" aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="tel:+919876543210" class="nav-phone">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 98765 43210
+        </a>
+        <a href="#contact" class="btn btn-dark btn-sm">Plan my trip</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-card" style="--img:url('https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&amp;fit=crop&amp;w=2000&amp;q=80')">
+      <div class="hero-content">
+        <span class="pill pill-glass">
+          <svg class="ic star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Loved by 18,000+ travellers
+        </span>
+        <h1>Go somewhere <em>unforgettable.</em></h1>
+        <p class="lead">Handcrafted holidays, hidden stays and local guides across 120+ destinations, planned end to end by people who've actually been there.</p>
+        <div class="hero-actions">
+          <a href="#packages" class="btn btn-primary">
+            Explore packages
+            <svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#about" class="btn-play">
+            <span class="play-ring"><svg viewBox="0 0 24 24"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+            Watch our story
+          </a>
+        </div>
+      </div>
+
+      <aside class="hero-aside" aria-label="Featured trip">
+        <div class="glass-card place-card">
+          <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&amp;fit=crop&amp;w=200&amp;h=200&amp;q=70" alt="">
+          <div>
+            <small>Trip of the week</small>
+            <b>Cappadocia, Türkiye</b>
+            <span class="rating-sm">
+              <svg class="ic star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.9 · Sunrise balloon safari
+            </span>
+          </div>
+        </div>
+        <div class="glass-card people-card">
+          <div class="avatars">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=70" alt="">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=70" alt="">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=70" alt="">
+            <span>+18K</span>
+          </div>
+          <p><b>Happy travellers</b> explored with us this year</p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- ===== Booking widget (CSS-only tabs) ===== -->
+    <div class="booking" id="book">
+      <input type="radio" name="bk" id="bk-tours" class="sr-only" checked>
+      <input type="radio" name="bk" id="bk-hotels" class="sr-only">
+      <input type="radio" name="bk" id="bk-flights" class="sr-only">
+
+      <div class="bk-tabs" role="tablist">
+        <label for="bk-tours">
+          <svg class="ic" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+          Tours
+        </label>
+        <label for="bk-hotels">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>
+          Hotels
+        </label>
+        <label for="bk-flights">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+          Flights
+        </label>
+      </div>
+
+      <!-- Tours -->
+      <form class="bk-panel bk-tours" action="#" aria-label="Search tours">
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Destination</span>
+          <input type="text" placeholder="Where do you want to go?">
+        </label>
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Travel date</span>
+          <input type="date">
+        </label>
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Duration</span>
+          <select>
+            <option>Any length</option>
+            <option>Weekend (2–3 days)</option>
+            <option>Short (4–6 days)</option>
+            <option>Week (7–9 days)</option>
+            <option>Long (10+ days)</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Travellers</span>
+          <select>
+            <option>2 Adults</option>
+            <option>1 Adult</option>
+            <option>2 Adults, 1 Child</option>
+            <option>2 Adults, 2 Children</option>
+            <option>Group (5+)</option>
+          </select>
+        </label>
+        <button type="button" class="bk-submit">
+          <svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span>Search</span>
+        </button>
+      </form>
+
+      <!-- Hotels -->
+      <form class="bk-panel bk-hotels" action="#" aria-label="Search hotels">
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>City or hotel</span>
+          <input type="text" placeholder="e.g. Udaipur, Bali, Paris">
+        </label>
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Check-in</span>
+          <input type="date">
+        </label>
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Check-out</span>
+          <input type="date">
+        </label>
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>Rooms &amp; guests</span>
+          <select>
+            <option>1 Room, 2 Guests</option>
+            <option>1 Room, 1 Guest</option>
+            <option>2 Rooms, 4 Guests</option>
+            <option>3+ Rooms</option>
+          </select>
+        </label>
+        <button type="button" class="bk-submit">
+          <svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span>Search</span>
+        </button>
+      </form>
+
+      <!-- Flights -->
+      <form class="bk-panel bk-flights" action="#" aria-label="Search flights">
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>From</span>
+          <input type="text" placeholder="Delhi (DEL)">
+        </label>
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>To</span>
+          <input type="text" placeholder="Denpasar (DPS)">
+        </label>
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Departure</span>
+          <input type="date">
+        </label>
+        <label class="field">
+          <span class="field-label"><svg class="ic" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Passengers &amp; class</span>
+          <select>
+            <option>1 Adult, Economy</option>
+            <option>2 Adults, Economy</option>
+            <option>1 Adult, Premium Economy</option>
+            <option>1 Adult, Business</option>
+          </select>
+        </label>
+        <button type="button" class="bk-submit">
+          <svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span>Search</span>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DESTINATIONS ================= -->
+<section class="section" id="destinations">
+  <div class="container">
+    <div class="section-head split reveal">
+      <div>
+        <span class="eyebrow">Top destinations</span>
+        <h2>Trending places our travellers <em>love</em></h2>
+      </div>
+      <a href="#packages" class="link-arrow">
+        View all destinations
+        <svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+
+    <div class="dest-grid">
+      <a href="#packages" class="dest dest-a reveal">
+        <img src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&amp;fit=crop&amp;w=1400&amp;q=80" alt="White houses and blue domes of Santorini above the sea" loading="lazy">
+        <span class="dest-chip">18 tours</span>
+        <div class="dest-info">
+          <span class="dest-country"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Greece</span>
+          <h3>Santorini</h3>
+          <p>From <b>₹89,999</b></p>
+        </div>
+        <span class="dest-go"><svg class="ic" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </a>
+
+      <a href="#packages" class="dest dest-b reveal">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Wooden street leading to a pagoda in Kyoto" loading="lazy">
+        <span class="dest-chip">12 tours</span>
+        <div class="dest-info">
+          <span class="dest-country"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Japan</span>
+          <h3>Kyoto</h3>
+          <p>From <b>₹1,09,999</b></p>
+        </div>
+        <span class="dest-go"><svg class="ic" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </a>
+
+      <a href="#packages" class="dest dest-c reveal">
+        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Overwater villas on a turquoise lagoon in the Maldives" loading="lazy">
+        <span class="dest-chip">26 tours</span>
+        <div class="dest-info">
+          <span class="dest-country"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Indian Ocean</span>
+          <h3>Maldives</h3>
+          <p>From <b>₹74,999</b></p>
+        </div>
+        <span class="dest-go"><svg class="ic" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </a>
+
+      <a href="#packages" class="dest dest-d reveal">
+        <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Green rice terraces in Bali" loading="lazy">
+        <span class="dest-chip">31 tours</span>
+        <div class="dest-info">
+          <span class="dest-country"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Indonesia</span>
+          <h3>Bali</h3>
+          <p>From <b>₹42,999</b></p>
+        </div>
+        <span class="dest-go"><svg class="ic" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </a>
+
+      <a href="#packages" class="dest dest-e reveal">
+        <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="The pink facade of Hawa Mahal in Jaipur" loading="lazy">
+        <span class="dest-chip">22 tours</span>
+        <div class="dest-info">
+          <span class="dest-country"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>India</span>
+          <h3>Jaipur</h3>
+          <p>From <b>₹18,499</b></p>
+        </div>
+        <span class="dest-go"><svg class="ic" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </a>
+
+      <a href="#packages" class="dest dest-f reveal">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="A wooden boat on an emerald alpine lake in the Dolomites" loading="lazy">
+        <span class="dest-chip">9 tours</span>
+        <div class="dest-info">
+          <span class="dest-country"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Italy</span>
+          <h3>Dolomites</h3>
+          <p>From <b>₹1,19,999</b></p>
+        </div>
+        <span class="dest-go"><svg class="ic" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Santorini</span><i>✦</i><span>Kyoto</span><i>✦</i><span>Maldives</span><i>✦</i><span>Bali</span><i>✦</i><span>Jaipur</span><i>✦</i><span>Machu Picchu</span><i>✦</i><span>Ha Long Bay</span><i>✦</i><span>Kerala</span><i>✦</i><span>Cappadocia</span><i>✦</i>
+      <span>Santorini</span><i>✦</i><span>Kyoto</span><i>✦</i><span>Maldives</span><i>✦</i><span>Bali</span><i>✦</i><span>Jaipur</span><i>✦</i><span>Machu Picchu</span><i>✦</i><span>Ha Long Bay</span><i>✦</i><span>Kerala</span><i>✦</i><span>Cappadocia</span><i>✦</i>
+    </div>
+  </div>
+</div>
+
+<!-- ================= ABOUT / WHY US ================= -->
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <img class="about-main" src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="A group of friends hiking together in the mountains" loading="lazy">
+      <img class="about-sub" src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="A map, camera and notebook laid out for trip planning" loading="lazy">
+
+      <div class="spin-badge">
+        <svg class="spin-text" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="circlePath" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+          <text><textPath href="#circlePath">EXPLORE • DISCOVER • WANDER • REPEAT •</textPath></text>
+        </svg>
+        <span class="spin-core">
+          <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        </span>
+      </div>
+
+      <div class="exp-card">
+        <strong>12+</strong>
+        <span>Years crafting<br>journeys</span>
+      </div>
+    </div>
+
+    <div class="about-text">
+      <span class="eyebrow">Why Voyara</span>
+      <h2>We sweat the details, so you can <em>just wander.</em></h2>
+      <p class="muted">From the first idea to the last airport transfer, a dedicated trip designer handles every booking, visa note and dinner reservation, and stays on call while you travel.</p>
+
+      <div class="features">
+        <div class="feature">
+          <span class="feature-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg></span>
+          <div>
+            <h3>Handpicked stays</h3>
+            <p>Every hotel is personally vetted by our team. No surprises at check-in.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="feature-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
+          <div>
+            <h3>Best price promise</h3>
+            <p>Found it cheaper within 48 hours? We'll refund the difference.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="feature-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span>
+          <div>
+            <h3>24/7 on-trip support</h3>
+            <p>A real human on WhatsApp, in your time zone, wherever you are.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="feature-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></span>
+          <div>
+            <h3>Flexible booking</h3>
+            <p>Change your dates up to 15 days before departure at no extra cost.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div><strong>18K+</strong><span>Happy travellers</span></div>
+        <div><strong>120+</strong><span>Destinations</span></div>
+        <div><strong>4.9<small>★</small></strong><span>Average rating</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PACKAGES (CSS-only filter) ================= -->
+<section class="section section-sand" id="packages">
+  <div class="container">
+    <input type="radio" name="pf" id="pf-all" class="sr-only" checked>
+    <input type="radio" name="pf" id="pf-beach" class="sr-only">
+    <input type="radio" name="pf" id="pf-mountains" class="sr-only">
+    <input type="radio" name="pf" id="pf-culture" class="sr-only">
+    <input type="radio" name="pf" id="pf-adventure" class="sr-only">
+
+    <div class="section-head split">
+      <div>
+        <span class="eyebrow">Tour packages</span>
+        <h2>Handpicked trips for <em>every</em> kind of traveller</h2>
+      </div>
+      <div class="pkg-filters" aria-label="Filter packages">
+        <label for="pf-all">All trips</label>
+        <label for="pf-beach">Beach</label>
+        <label for="pf-mountains">Mountains</label>
+        <label for="pf-culture">Culture</label>
+        <label for="pf-adventure">Adventure</label>
+      </div>
+    </div>
+
+    <div class="pkg-grid">
+
+      <article class="pkg-card" data-cat="beach">
+        <div class="pkg-media">
+          <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Island resort with overwater bungalows in the Maldives" loading="lazy">
+          <span class="badge badge-sun">Bestseller</span>
+          <input type="checkbox" id="wish-1" class="wish-toggle sr-only">
+          <label for="wish-1" class="wish" aria-label="Save Maldives trip to wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></label>
+          <span class="pkg-duration"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>5 Days / 4 Nights</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-top">
+            <span class="pkg-loc"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Maldives</span>
+            <span class="rating"><svg class="ic star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.9 <small>(312)</small></span>
+          </div>
+          <h3>Overwater Villa Escape</h3>
+          <ul class="pkg-tags"><li>Flights</li><li>Water villa</li><li>All meals</li></ul>
+          <div class="pkg-foot">
+            <div class="price"><small>From</small><b>₹1,24,999</b><span>/ person</span></div>
+            <a href="#book" class="btn-round" aria-label="Book Overwater Villa Escape"><svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg-card" data-cat="culture">
+        <div class="pkg-media">
+          <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Traditional houseboat on the palm-lined Kerala backwaters" loading="lazy">
+          <span class="badge badge-teal">Family pick</span>
+          <input type="checkbox" id="wish-2" class="wish-toggle sr-only">
+          <label for="wish-2" class="wish" aria-label="Save Kerala trip to wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></label>
+          <span class="pkg-duration"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>6 Days / 5 Nights</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-top">
+            <span class="pkg-loc"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Kerala, India</span>
+            <span class="rating"><svg class="ic star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.8 <small>(528)</small></span>
+          </div>
+          <h3>Backwaters &amp; Spice Hills</h3>
+          <ul class="pkg-tags"><li>Houseboat night</li><li>Munnar stay</li><li>Breakfast</li></ul>
+          <div class="pkg-foot">
+            <div class="price"><small>From</small><b>₹32,499</b><span>/ person</span></div>
+            <a href="#book" class="btn-round" aria-label="Book Backwaters and Spice Hills"><svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg-card" data-cat="mountains adventure">
+        <div class="pkg-media">
+          <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Snow-capped Himalayan peaks above a Nepali village" loading="lazy">
+          <span class="badge badge-dark">Small group</span>
+          <input type="checkbox" id="wish-3" class="wish-toggle sr-only">
+          <label for="wish-3" class="wish" aria-label="Save Everest trek to wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></label>
+          <span class="pkg-duration"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14 Days / 13 Nights</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-top">
+            <span class="pkg-loc"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Khumbu, Nepal</span>
+            <span class="rating"><svg class="ic star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>5.0 <small>(146)</small></span>
+          </div>
+          <h3>Everest Base Camp Trek</h3>
+          <ul class="pkg-tags"><li>Expert guide</li><li>Tea houses</li><li>Permits</li></ul>
+          <div class="pkg-foot">
+            <div class="price"><small>From</small><b>₹89,999</b><span>/ person</span></div>
+            <a href="#book" class="btn-round" aria-label="Book Everest Base Camp Trek"><svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg-card" data-cat="culture">
+        <div class="pkg-media">
+          <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="The Colosseum in Rome under a blue sky" loading="lazy">
+          <span class="badge badge-sun">−15%</span>
+          <input type="checkbox" id="wish-4" class="wish-toggle sr-only">
+          <label for="wish-4" class="wish" aria-label="Save Italy trip to wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></label>
+          <span class="pkg-duration"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>8 Days / 7 Nights</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-top">
+            <span class="pkg-loc"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Rome → Venice</span>
+            <span class="rating"><svg class="ic star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.8 <small>(401)</small></span>
+          </div>
+          <h3>Classic Italy by Rail</h3>
+          <ul class="pkg-tags"><li>Rail passes</li><li>Boutique hotels</li><li>Skip-the-line</li></ul>
+          <div class="pkg-foot">
+            <div class="price"><small>From <s>₹1,75,999</s></small><b>₹1,49,999</b><span>/ person</span></div>
+            <a href="#book" class="btn-round" aria-label="Book Classic Italy by Rail"><svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg-card" data-cat="beach adventure">
+        <div class="pkg-media">
+          <img src="https://images.unsplash.com/photo-1534008897995-27a23e859048?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Longtail boats in a turquoise bay surrounded by limestone cliffs in Thailand" loading="lazy">
+          <span class="badge badge-teal">New</span>
+          <input type="checkbox" id="wish-5" class="wish-toggle sr-only">
+          <label for="wish-5" class="wish" aria-label="Save Thailand trip to wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></label>
+          <span class="pkg-duration"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>7 Days / 6 Nights</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-top">
+            <span class="pkg-loc"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Phuket &amp; Krabi</span>
+            <span class="rating"><svg class="ic star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.7 <small>(689)</small></span>
+          </div>
+          <h3>Thai Island Hopper</h3>
+          <ul class="pkg-tags"><li>Speedboat tours</li><li>Snorkelling</li><li>Beach resort</li></ul>
+          <div class="pkg-foot">
+            <div class="price"><small>From</small><b>₹58,999</b><span>/ person</span></div>
+            <a href="#book" class="btn-round" aria-label="Book Thai Island Hopper"><svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pkg-card" data-cat="mountains culture adventure">
+        <div class="pkg-media">
+          <img src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="The ruins of Machu Picchu beneath a green mountain peak" loading="lazy">
+          <span class="badge badge-dark">Bucket list</span>
+          <input type="checkbox" id="wish-6" class="wish-toggle sr-only">
+          <label for="wish-6" class="wish" aria-label="Save Peru trip to wishlist"><svg class="ic" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></label>
+          <span class="pkg-duration"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>10 Days / 9 Nights</span>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-top">
+            <span class="pkg-loc"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Cusco, Peru</span>
+            <span class="rating"><svg class="ic star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>4.9 <small>(207)</small></span>
+          </div>
+          <h3>Inca Trail to Machu Picchu</h3>
+          <ul class="pkg-tags"><li>Sacred Valley</li><li>Train + trek</li><li>Local guide</li></ul>
+          <div class="pkg-foot">
+            <div class="price"><small>From</small><b>₹2,14,999</b><span>/ person</span></div>
+            <a href="#book" class="btn-round" aria-label="Book Inca Trail to Machu Picchu"><svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="center-cta">
+      <a href="#contact" class="btn btn-outline">
+        Can't decide? Get a custom itinerary
+        <svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>Your dream trip in <em>three</em> easy steps</h2>
+      <p class="muted">No endless tabs, no hidden fees. Just a conversation with someone who loves planning trips as much as you love taking them.</p>
+    </div>
+
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step-num">01</span>
+        <span class="step-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <h3>Tell us your dream</h3>
+        <p>Share where, when and how you like to travel. A five-minute chat is all it takes.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">02</span>
+        <span class="step-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></span>
+        <h3>Get a tailored plan</h3>
+        <p>Receive a day-by-day itinerary within 24 hours, and tweak it until it feels just right.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step-num">03</span>
+        <span class="step-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span>
+        <h3>Pack &amp; take off</h3>
+        <p>We handle tickets, stays and transfers. You just show up and enjoy the view.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= OFFER ================= -->
+<section class="section section-tight">
+  <div class="container">
+    <div class="offer reveal">
+      <div class="offer-text">
+        <span class="pill pill-sun">Limited time</span>
+        <h2>Early-bird winter sale. Save up to <em>30%</em></h2>
+        <p>Book any international package by 31 December 2026 for travel through June 2027. Free date changes included.</p>
+        <div class="coupon">
+          <span>Use code</span>
+          <b>VOYARA30</b>
+        </div>
+        <div class="offer-actions">
+          <a href="#packages" class="btn btn-primary">
+            Grab the deal
+            <svg class="ic" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <span class="offer-note">
+            <svg class="ic" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            No-cost EMI available
+          </span>
+        </div>
+      </div>
+      <div class="offer-media">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Golden sunset over a calm tropical beach" loading="lazy">
+        <span class="sticker"><small>Save</small>30%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head split reveal">
+      <div>
+        <span class="eyebrow">Traveller stories</span>
+        <h2>Don't just take <em>our</em> word for it</h2>
+      </div>
+      <div class="rating-summary">
+        <strong>4.9</strong>
+        <div>
+          <span class="stars" aria-label="4.9 out of 5 stars">★★★★★</span>
+          <small>From 12,400+ verified reviews</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-track">
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>“Our honeymoon was flawless. The villa upgrade they quietly negotiated was a surprise we'll never forget.”</blockquote>
+        <figcaption>
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70" alt="">
+          <div><b>Ananya Mehta</b><span>Maldives · Mar 2026</span></div>
+        </figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>“The guides were incredible and the acclimatisation plan was spot on. I felt safe every single day on the trail.”</blockquote>
+        <figcaption>
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70" alt="">
+          <div><b>Rohan Kapoor</b><span>Everest Base Camp · Oct 2026</span></div>
+        </figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>“Houseboat, spice farms, a cooking class with a local family. It felt like travelling with a friend who knows everyone.”</blockquote>
+        <figcaption>
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70" alt="">
+          <div><b>Clara Jensen</b><span>Kerala · Jan 2026</span></div>
+        </figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>“Every train, transfer and museum ticket was sorted. We just followed the itinerary and soaked in Italy.”</blockquote>
+        <figcaption>
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70" alt="">
+          <div><b>David Rodrigues</b><span>Classic Italy · May 2026</span></div>
+        </figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>“Booked last minute and still got the best villas. Support picked up at 2 AM when our connecting flight was delayed.”</blockquote>
+        <figcaption>
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;w=120&amp;h=120&amp;q=70" alt="">
+          <div><b>Meera Iyer</b><span>Bali · Aug 2026</span></div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="section section-tight">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">#VoyaraMoments</span>
+      <h2>Postcards from our <em>travellers</em></h2>
+    </div>
+    <div class="gallery">
+      <a href="#" class="g-item g-a"><img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Aerial view of boats near a white sand beach" loading="lazy"><span class="g-ov"><svg class="ic" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>@sea.and.sand</span></a>
+      <a href="#" class="g-item g-b"><img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="A scuba diver among a school of fish" loading="lazy"><span class="g-ov"><svg class="ic" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>@deepblue.dev</span></a>
+      <a href="#" class="g-item g-c"><img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Limestone islands rising from Ha Long Bay" loading="lazy"><span class="g-ov"><svg class="ic" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>@nomad.nisha</span></a>
+      <a href="#" class="g-item g-d"><img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="View of a pine forest from inside a tent" loading="lazy"><span class="g-ov"><svg class="ic" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>@campfire.tales</span></a>
+      <a href="#" class="g-item g-e"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="The Milky Way over snowy mountains" loading="lazy"><span class="g-ov"><svg class="ic" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>@starry.trails</span></a>
+      <a href="#" class="g-item g-f"><img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="The Taj Mahal framed by a red sandstone archway" loading="lazy"><span class="g-ov"><svg class="ic" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>@arjun.wanders</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section section-sand" id="faq">
+  <div class="container faq-grid">
+    <div class="faq-intro reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions? We've got <em>answers.</em></h2>
+      <p class="muted">Everything you need to know before you book. Can't find what you're looking for? Our trip designers are a message away.</p>
+      <div class="contact-card">
+        <span class="feature-ic"><svg class="ic" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></span>
+        <div>
+          <b>Talk to a trip designer</b>
+          <a href="tel:+919876543210">+91 98765 43210</a>
+          <a href="mailto:hello@voyara.travel">hello@voyara.travel</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-list">
+      <details open>
+        <summary>Can I customise a package?<span class="faq-ic"></span></summary>
+        <p>Absolutely. Every package is a starting point. Add nights, swap hotels, include a cooking class or skip a city. Your trip designer rebuilds the itinerary and price for you within a day.</p>
+      </details>
+      <details>
+        <summary>What's included in the package price?<span class="faq-ic"></span></summary>
+        <p>Each package lists its inclusions: typically stays, daily breakfast, transfers, guided experiences and entry tickets. Flights are included wherever you see the “Flights” tag. Taxes are always shown upfront.</p>
+      </details>
+      <details>
+        <summary>Do you help with visas?<span class="faq-ic"></span></summary>
+        <p>Yes. We share a document checklist, review your application and book visa appointments where needed. E-visas for most Asian destinations can be handled entirely online.</p>
+      </details>
+      <details>
+        <summary>What is your cancellation policy?<span class="faq-ic"></span></summary>
+        <p>Cancel up to 30 days before departure for a full refund minus airline fees. Within 30 days, partial refunds apply based on hotel and supplier policies, all spelled out before you pay.</p>
+      </details>
+      <details>
+        <summary>Is travel insurance included?<span class="faq-ic"></span></summary>
+        <p>International packages come with basic travel insurance covering medical emergencies and trip delays. You can upgrade to comprehensive cover at checkout.</p>
+      </details>
+      <details>
+        <summary>How can I pay?<span class="faq-ic"></span></summary>
+        <p>UPI, credit and debit cards, net banking, and no-cost EMI on select cards. Lock your trip with a 25% deposit and pay the rest 30 days before you fly.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA / NEWSLETTER ================= -->
+<section class="section section-tight" id="contact">
+  <div class="container">
+    <div class="cta" style="--img:url('https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&amp;fit=crop&amp;w=2000&amp;q=80')">
+      <span class="eyebrow eyebrow-light">Newsletter</span>
+      <h2>Your next adventure starts in your <em>inbox</em></h2>
+      <p>Join 50,000+ travellers getting secret fares, fresh itineraries and zero spam.</p>
+      <form class="subscribe" action="#">
+        <label for="email" class="sr-only">Email address</label>
+        <svg class="ic" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        <input type="email" id="email" placeholder="Enter your email address" autocomplete="email">
+        <button type="button" class="btn btn-primary">Subscribe</button>
+      </form>
+      <small>Unsubscribe anytime. We respect your inbox.</small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo logo-light">
+          <span class="logo-mark">
+            <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </span>
+          Voyara
+        </a>
+        <p>Handcrafted holidays for curious people. Planned by humans, loved by 18,000+ travellers since 2014.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg class="ic" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="ic" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg class="ic" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg class="ic" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Tour packages</a></li>
+          <li><a href="#">Honeymoons</a></li>
+          <li><a href="#">Group tours</a></li>
+          <li><a href="#">Visa assistance</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Travel journal</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Partner with us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul class="contact-list">
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>4th Floor, Horizon Tower, Bandra West, Mumbai 400050</li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><svg class="ic" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:hello@voyara.travel">hello@voyara.travel</a></li>
+          <li><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Mon–Sat, 9 AM – 9 PM IST</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Voyara Travels Pvt. Ltd. All rights reserved.</p>
+      <ul>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Cancellation policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-wordmark" aria-hidden="true">Voyara</div>
+</footer>
+
+<a href="#top" class="to-top" aria-label="Back to top">
+  <svg class="ic" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</a>
+
+</body>
+</html>
